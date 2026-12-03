@@ -56,6 +56,8 @@ var CONTENT={
   ],
   education:{degree:'B.S. Information Technology',school:'Qassim University',date:'2020 – 2025'},
   projects:[
+    {name:'Arabic RAG Assistant',kind:'Arabic question answering · RAG',date:'In progress',color:'sage',url:'https://github.com/its-deema/arabic-rag-hrsd',
+     desc:'A retrieval-augmented generation (RAG) assistant that answers Arabic questions, in Modern Standard Arabic and Saudi dialect, from official HRSD sources such as the Labor Law and FAQs. Each answer cites the article or page it relies on, and the assistant states clearly when no answer is available.',tags:['Python','RAG','Arabic NLP']},
     {name:'Nafas',kind:'AI mood journaling app',date:'Dec 2025',color:'lav',
      desc:'Tracks emotional patterns through chat, with LLaMA 3.2 running locally and MongoDB for storage.',tags:['LLaMA 3.2','MongoDB','Local AI']},
     {name:'Tooth Truth',kind:'Dental disease classification · graduation project',date:'Apr 2025',color:'sky',url:'https://github.com/its-deema/ToothTruth-Dental-Disease-Classification',
@@ -121,6 +123,8 @@ var CONTENT={
   ],
   education:{degree:'بكالوريوس تقنية المعلومات',school:'جامعة القصيم',date:'2020 – 2025'},
   projects:[
+    {name:'مساعد RAG بالعربي',kind:'إجابة الأسئلة بالعربي · ⁦RAG⁩',date:'قيد التطوير',color:'sage',url:'https://github.com/its-deema/arabic-rag-hrsd',
+     desc:'مساعد قائم على تقنية التوليد المعزّز بالاسترجاع (⁦RAG⁩) يجيب عن الأسئلة بالفصحى واللهجة السعودية من المصادر الرسمية لوزارة الموارد البشرية والتنمية الاجتماعية، كنظام العمل والأسئلة الشائعة. يُشير كل جواب إلى المادة أو الصفحة التي استند إليها، ويُصرّح المساعد بوضوح عند عدم توفر الإجابة.',tags:['Python','⁦RAG⁩','معالجة اللغة العربية']},
     {name:'نَفَس',kind:'تطبيق يوميات المزاج بالذكاء الاصطناعي',date:'ديسمبر 2025',color:'lav',
      desc:'يتتبّع أنماط المشاعر عبر المحادثة، باستخدام LLaMA 3.2 محلياً وقاعدة MongoDB للتخزين.',tags:['LLaMA 3.2','MongoDB','ذكاء اصطناعي محلي']},
     {name:'Tooth Truth',kind:'تصنيف أمراض الأسنان · مشروع التخرج',date:'أبريل 2025',color:'sky',url:'https://github.com/its-deema/ToothTruth-Dental-Disease-Classification',
